@@ -1,0 +1,17 @@
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\DL_ApprSystem.deps.json
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\DL_ApprSystem.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\DL_ApprSystem.pdb
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.AssemblyInfoInputs.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.AssemblyInfo.cs
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.csproj.CoreCompileInputs.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\refint\DL_ApprSystem.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.pdb
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\ref\DL_ApprSystem.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\DL_ApprSystem.runtimeconfig.json
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.csproj.AssemblyReference.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprSystem.genruntimeconfig.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\ApprSystem_Utility.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\bin\Debug\net9.0\ApprSystem_Utility.pdb
+C:\Users\kusal\OneDrive\Desktop\WebForm\DL_ApprSystem\obj\Debug\net9.0\DL_ApprS.5E25A556.Up2Date

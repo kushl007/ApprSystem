@@ -1,0 +1,324 @@
+﻿@* @model DL_ApprSystem.Model.CaseStudySolutionDetails
+
+@{
+    ViewBag.Title = "insertCaseStudySolutionDetails";
+    Layout = "~/Views/Shared/Mylayout.cshtml";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>insertCaseStudySolutionDetails</title>
+</head>
+<body>
+
+<h4>CaseStudySolutionDetails</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="insertCaseStudySolutionDetails">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+           
+            <div class="form-group">
+                <label asp-for="CaseStudy" class="control-label"></label>
+                <input asp-for="CaseStudy" class="form-control" />
+                <span asp-validation-for="CaseStudy" class="text-danger"></span>
+            </div>
+          
+            <div class="form-group">
+                <label asp-for="AssessmentID" class="control-label"></label>
+                <select asp-for="AssessmentID" asp-items="ViewBag.A" class="form-control">
+                <option value="">-- Select Role --</option>
+                </select>
+                 <span asp-validation-for="AssessmentID" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Soln1" class="control-label"></label>
+                <input asp-for="Soln1" class="form-control" />
+                <span asp-validation-for="Soln1" class="text-danger"></span>
+            </div>
+            
+                <div class="form-group">
+                    <label asp-for="Comp1" class="control-label"></label>
+                    <select asp-for="Comp1" asp-items="ViewBag.C" class="form-control">
+                    <option value="">-- Select Role --</option>
+                    </select>
+                    <span asp-validation-for="Comp1" class="text-danger"></span>
+                </div>
+            <div class="form-group">
+                <label asp-for="Soln2" class="control-label"></label>
+                <input asp-for="Soln2" class="form-control" />
+                <span asp-validation-for="Soln2" class="text-danger"></span>
+            </div>
+           
+                <div class="form-group">
+                    <label asp-for="Comp2" class="control-label"></label>
+                    <select asp-for="Comp2" asp-items="ViewBag.C" class="form-control">
+                        <option value="">-- Select Role --</option>
+                    </select>
+                    <span asp-validation-for="Comp2" class="text-danger"></span>
+                </div>
+            <div class="form-group">
+                <label asp-for="Soln3" class="control-label"></label>
+                <input asp-for="Soln3" class="form-control" />
+                <span asp-validation-for="Soln3" class="text-danger"></span>
+            </div>
+            
+                <div class="form-group">
+                    <label asp-for="Comp3" class="control-label"></label>
+                    <select asp-for="Comp3" asp-items="ViewBag.C" class="form-control">
+                        <option value="">-- Select Role --</option>
+                    </select>
+                    <span asp-validation-for="Comp3" class="text-danger"></span>
+                </div>
+            <div class="form-group">
+                <label asp-for="Soln4" class="control-label"></label>
+                <input asp-for="Soln4" class="form-control" />
+                <span asp-validation-for="Soln4" class="text-danger"></span>
+            </div>
+            
+                <div class="form-group">
+                    <label asp-for="Comp4" class="control-label"></label>
+                    <select asp-for="Comp4" asp-items="ViewBag.C" class="form-control">
+                        <option value="">-- Select Role --</option>
+                    </select>
+                    <span asp-validation-for="Comp4" class="text-danger"></span>
+                </div>
+            <div class="form-group">
+                <label asp-for="CreatedBy" class="control-label"></label>
+                <input asp-for="CreatedBy" class="form-control" />
+                <span asp-validation-for="CreatedBy" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsReviewed" /> @Html.DisplayNameFor(model => model.IsReviewed)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+                <p>@ViewBag.Message</p>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+</body>
+</html>
+ *@
+
+@model DL_ApprSystem.Model.CaseStudySolutionDetails
+
+@{
+    ViewBag.Title = "Insert Case Study Solution Details";
+    Layout = "~/Views/Shared/Mylayout.cshtml";
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #d0e9c6;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        background-color: #f5f5dc;
+        padding: 30px 40px;
+        border-radius: 10px;
+        width: 600px;
+        margin: auto;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+        .form-row .form-control,
+        .form-row select {
+            width: 100%;
+        }
+
+    .form-control,
+    select {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        background-color: #e6f2ff;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+        background-color: steelblue;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+        .submit-btn:hover {
+            background-color: #4682b4;
+        }
+
+    .text-danger {
+        font-size: 13px;
+        color: red;
+    }
+
+    h4 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .dropdown-right {
+        width: 180px;
+    }
+
+</style>
+
+<script>
+    function validateForm() {
+        var isValid = true;
+        var errorMessage = "";
+
+        
+        var assessment = document.querySelector("[name='AssessmentID']").value;
+        if (assessment.trim() === "") {
+            errorMessage += "- Please select an Assessment.\n";
+            isValid = false;
+        }
+
+        
+        var caseStudy = document.querySelector("[name='CaseStudy']").value;
+        if (caseStudy.trim() === "") {
+            errorMessage += "- Case Study cannot be empty.\n";
+            isValid = false;
+        }
+
+        
+        for (var i = 1; i <= 4; i++) {
+            var soln = document.querySelector("[name='Soln' + i]").value;
+            var comp = document.querySelector("[name='Comp' + i]").value;
+
+            if (soln.trim() === "") {
+                errorMessage += `- Solution-${String.fromCharCode(64 + i)} cannot be empty.\n`;
+                isValid = false;
+            }
+            if (comp.trim() === "") {
+                errorMessage += `- Please select Competency for Solution-${String.fromCharCode(64 + i)}.\n`;
+                isValid = false;
+            }
+        }
+
+        
+        if (!isValid) {
+            alert("Please fix the following errors:\n\n" + errorMessage);
+        }
+
+        return isValid;
+    }
+</script>
+
+
+<div class="container">
+    <h4>Create CASE STUDY and 4 Solutions</h4>
+    <form asp-action="insertCaseStudySolutionDetails" onsubmit="return validateForm()">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="form-row form-group">
+            <label>Assessment</label>
+            <select asp-for="AssessmentID" asp-items="ViewBag.A" class="form-control dropdown-right">
+                <option value="">-- Select --</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Type Case Study</label>
+            <input asp-for="CaseStudy" class="form-control" />
+            <span asp-validation-for="CaseStudy" class="text-danger"></span>
+        </div>
+
+        <div class="form-row form-group">
+            <div style="flex: 2;">
+                <label>Solution-A</label>
+                <input asp-for="Soln1" class="form-control" />
+                <span asp-validation-for="Soln1" class="text-danger"></span>
+            </div>
+            <div class="dropdown-right">
+                <label>&nbsp;</label>
+                <select asp-for="Comp1" asp-items="ViewBag.C" class="form-control">
+                    <option value="">--Select--</option>
+                </select>
+                <span asp-validation-for="Comp1" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="form-row form-group">
+            <div style="flex: 2;">
+                <label>Solution-B</label>
+                <input asp-for="Soln2" class="form-control" />
+                <span asp-validation-for="Soln2" class="text-danger"></span>
+            </div>
+            <div class="dropdown-right">
+                <label>&nbsp;</label>
+                <select asp-for="Comp2" asp-items="ViewBag.C" class="form-control">
+                    <option value="">--Select--</option>
+                </select>
+                <span asp-validation-for="Comp2" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="form-row form-group">
+            <div style="flex: 2;">
+                <label>C</label>
+                <input asp-for="Soln3" class="form-control" />
+                <span asp-validation-for="Soln3" class="text-danger"></span>
+            </div>
+            <div class="dropdown-right">
+                <label>&nbsp;</label>
+                <select asp-for="Comp3" asp-items="ViewBag.C" class="form-control">
+                    <option value="">--Select--</option>
+                </select>
+                <span asp-validation-for="Comp3" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="form-row form-group">
+            <div style="flex: 2;">
+                <label>D</label>
+                <input asp-for="Soln4" class="form-control" />
+                <span asp-validation-for="Soln4" class="text-danger"></span>
+            </div>
+            <div class="dropdown-right">
+                <label>&nbsp;</label>
+                <select asp-for="Comp4" asp-items="ViewBag.C" class="form-control">
+                    <option value="">--Select--</option>
+                </select>
+                <span asp-validation-for="Comp4" class="text-danger"></span>
+            </div>
+        </div>
+
+        <input type="submit" value="SUBMIT" class="submit-btn" />
+        <p>@ViewBag.Message</p>
+    </form>
+</div>

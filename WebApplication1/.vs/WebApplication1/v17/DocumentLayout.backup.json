@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|c:\\users\\kusal\\onedrive\\desktop\\webform\\webapplication1\\updatestudentdata.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:updatestudentdata.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:emp_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:emp_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\updatestudentdata.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:updatestudentdata.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{09CF579C-ABB3-49FF-8F64-AC1C52D2A044}|WebApplication1.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateStudentData.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\UpdateStudentData.aspx.cs",
+              "RelativeDocumentMoniker": "UpdateStudentData.aspx.cs",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\UpdateStudentData.aspx.cs",
+              "RelativeToolTip": "UpdateStudentData.aspx.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T16:03:14.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "emp_info.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx.cs",
+              "RelativeDocumentMoniker": "emp_info.aspx.cs",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx.cs",
+              "RelativeToolTip": "emp_info.aspx.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwEEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T21:15:34.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-25T19:15:07.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "emp_info.aspx",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx",
+              "RelativeDocumentMoniker": "emp_info.aspx",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\emp_info.aspx",
+              "RelativeToolTip": "emp_info.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-17T21:14:22.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateStudentData.aspx",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\UpdateStudentData.aspx",
+              "RelativeDocumentMoniker": "UpdateStudentData.aspx",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\UpdateStudentData.aspx",
+              "RelativeToolTip": "UpdateStudentData.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-30T15:37:50.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Users\\kusal\\OneDrive\\Desktop\\WebForm\\WebApplication1\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-17T20:51:35.716Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

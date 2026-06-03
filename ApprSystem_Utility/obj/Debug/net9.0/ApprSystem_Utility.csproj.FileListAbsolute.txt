@@ -1,0 +1,11 @@
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\bin\Debug\net9.0\ApprSystem_Utility.deps.json
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\bin\Debug\net9.0\ApprSystem_Utility.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\bin\Debug\net9.0\ApprSystem_Utility.pdb
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.AssemblyInfoInputs.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.AssemblyInfo.cs
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.csproj.CoreCompileInputs.cache
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\refint\ApprSystem_Utility.dll
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ApprSystem_Utility.pdb
+C:\Users\kusal\OneDrive\Desktop\WebForm\ApprSystem_Utility\obj\Debug\net9.0\ref\ApprSystem_Utility.dll
